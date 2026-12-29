@@ -1,0 +1,9 @@
+project: savantenvs/awstaghelper
+target: tag_resources
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tag_resources/testsuite
+cmds:
+  - cmd: /mayhem/tag_resources
+    libfuzzer: true
+    timeout: 10
